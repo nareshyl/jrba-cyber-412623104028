@@ -10,7 +10,7 @@ logsource:
 detection:
     selection:
         process: sshd
-                event: failed
+        event: failed
     timeframe: 5m
     condition: selection | count() by ip >= 10
 falsepositives:

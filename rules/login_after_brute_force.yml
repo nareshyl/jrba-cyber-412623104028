@@ -10,8 +10,8 @@ logsource:
 detection:
     selection:
         process: sshd
-                event: accepted
-                method: password
+        event: accepted
+        method: password
     timeframe: 5m
     condition: selection
 falsepositives:
