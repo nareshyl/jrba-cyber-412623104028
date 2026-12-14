@@ -28,6 +28,3 @@ Run every command from this repository's top folder. Do not commit `.venv/` or `
 
 The supplied evidence produces 231 parsed authentication events, 6,294 web requests, two compromised SSH password logins, 19 alerts, four email verdicts (phishing / clean / suspicious / phishing), 9 phishing IOCs and 12 risk findings. The included local test suite currently passes 24 tests. These are local results; a green GitHub Actions badge/run can only be claimed after pushing to a public GitHub repository.
 
-## Before submission
-
-Create the public repository using the exact name `jrba-cyber-<RegisterNumber>`, push the project, verify the Actions run, and use your actual College Code, Register Number and name in the Google Drive folder. Complete the AI Usage Log with the exact prompts you personally typed and your own verification notes. Add the report and a demo video (maximum 3 minutes) to a Drive folder shared as “Anyone with the link – Viewer”. The GitHub and Drive links and the Google Form submission are not created by this local project.
