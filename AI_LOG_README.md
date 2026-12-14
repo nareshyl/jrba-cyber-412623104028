@@ -8,3 +8,9 @@ Suggested prompts (type them yourself only if useful):
 - Task 3: “Explain SPF fail, DKIM none and DMARC fail, and what a pass does not prove. Check whether a look-alike sender domain can still be phishing.”
 - Task 3: “Calculate this CVSS v3.1 vector using the official formula and show the intermediate impact and exploitability values.”
 - Task 4: “Why does this failing test show that Python round() is not CVSS Roundup? Explain the smallest safe correction without rewriting the module.”
+
+## Three-line reflection draft (edit so it reflects your own experience)
+
+ChatGPT helped most with structuring the log parsers, detection functions and test coverage across the four practical tasks.
+The first run exposed helper-function errors such as the incorrect IP-range check, incomplete defanging, entropy base and CVSS rounding; the supplied examples and pytest checks were used to correct them.
+Next time I will ask narrower questions, test each suggested change immediately, and verify security standards and risk scores against their primary references before accepting them.
