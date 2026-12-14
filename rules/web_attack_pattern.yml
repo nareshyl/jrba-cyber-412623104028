@@ -1,0 +1,19 @@
+title: Suspicious web attack path
+id: f0b501f1-e348-5704-96a2-2ebd29e74088
+status: experimental
+description: Request path contains a known traversal, injection or exposed-file pattern
+author: Sembaruthi SOC trainee
+date: 2026-11-20
+logsource:
+    product: webserver
+    service: access
+detection:
+    selection:
+        path|contains: suspicious_pattern
+    condition: selection
+falsepositives:
+    - Security testing authorised by the system owner
+level: high
+tags:
+    - attack.initial_access
+    - attack.t1190

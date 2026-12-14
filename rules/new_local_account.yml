@@ -1,0 +1,19 @@
+title: New local account created
+id: b9e38a3d-26ec-5a6e-adac-98ba8632e51a
+status: experimental
+description: A local account is created on the server
+author: Sembaruthi SOC trainee
+date: 2026-11-20
+logsource:
+    product: linux
+    service: auditd
+detection:
+    selection:
+        event: new_user
+    condition: selection
+falsepositives:
+    - Approved onboarding or maintenance account creation
+level: high
+tags:
+    - attack.persistence
+    - attack.t1136.001

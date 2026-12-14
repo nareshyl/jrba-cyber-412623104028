@@ -1,0 +1,7 @@
+S.No,Task,AI tool,Prompt I typed (copy exactly),What the AI gave (1–2 lines),How I checked it,Correct? (Yes / Partly / No)
+1,All tasks,ChatGPT,"read the pdf and follow the instructions to complete the project .",Generated an implementation plan and code for the five-task assessment.,Ran all four scripts and pytest against the supplied starter data; compared terminal results with the PDF Check yourself tables.,Partly – implementation tested locally; human review and submission steps remain
+2,Task 1,ChatGPT,"",,,,,
+3,Task 2,ChatGPT,"",,,,,
+4,Task 3,ChatGPT,"",,,,,
+5,Task 3,ChatGPT,"",,,,,
+6,Task 4,ChatGPT,"",,,,,

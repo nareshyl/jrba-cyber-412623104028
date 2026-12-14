@@ -1,0 +1,22 @@
+title: Successful SSH password login after repeated failures
+id: 170fc134-afd6-5159-bcb2-dd1fd8ff5196
+status: experimental
+description: A password login succeeds from a source with repeated prior failures
+author: Sembaruthi SOC trainee
+date: 2026-11-20
+logsource:
+    product: linux
+    service: sshd
+detection:
+    selection:
+        process: sshd
+                event: accepted
+                method: password
+    timeframe: 5m
+    condition: selection
+falsepositives:
+    - Authorised recovery after a user mistypes a password
+level: critical
+tags:
+    - attack.initial_access
+    - attack.t1078
