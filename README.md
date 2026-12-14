@@ -28,6 +28,6 @@ Run every command from this repository's top folder. Do not commit `.venv/` or `
 
 The supplied evidence produces 231 parsed authentication events, 6,294 web requests, two compromised SSH password logins, 19 alerts, four email verdicts (phishing / clean / suspicious / phishing), 9 phishing IOCs and 12 risk findings. The included local test suite currently passes 24 tests. These are local results; a green GitHub Actions badge/run can only be claimed after pushing to a public GitHub repository.
 
-=======
+## Screenshot
 ![App Diagram](./images/Screenshot%20From%202026-12-14%2016-30-02.png)
 >>>>>>> 597ce1f (Updating md)
