@@ -30,4 +30,4 @@ The supplied evidence produces 231 parsed authentication events, 6,294 web reque
 
 ## Screenshot
 ![App Diagram](./images/Screenshot%20From%202026-12-14%2016-30-02.png)
->>>>>>> 597ce1f (Updating md)
+
